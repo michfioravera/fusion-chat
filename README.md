@@ -1,8 +1,8 @@
 # Fusion Chat
 
-Chat front-end with word clusters visualization for simulating conversations and exploring patterns between messages via graph interactions.
+Chat simulation with word graph for exploring patterns between messages.
 
-- **Multi-User** switch
+- **Multi-User** front-end
 - **In-Memory** storage (no backend)
 - **Responsive** design
 
