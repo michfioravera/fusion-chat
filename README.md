@@ -1,16 +1,10 @@
 # Fusion Chat
 
-A real-time chat application with intelligent NLP-driven word clustering and interactive D3.js force-directed graph visualization. Perfect for simulating multi-user conversations and exploring message patterns through dynamic graph interactions.
+Chat front-end with word clusters visualization for simulating conversations and exploring patterns between messages via graph interactions.
 
-## Features
-
-- **Multi-User Chat**: Create and switch between different user personas seamlessly
-- **Smart Word Clustering**: Uses TF-IDF and K-means clustering to group related words
-- **Interactive Graph**: D3.js force-directed visualization showing word relationships
-- **Real-Time Updates**: Messages instantly update the graph visualization
-- **In-Memory Storage**: All data persists in the browser session (no backend required)
-- **Message Highlighting**: Click graph nodes to highlight all messages containing that word
-- **Responsive Design**: Beautiful dark-themed UI that works on all screen sizes
+- **Multi-User** switch
+- **In-Memory** storage (no backend)
+- **Responsive** design
 
 ## Tech Stack
 
@@ -211,7 +205,7 @@ pnpm run typecheck        # Check TypeScript types
 pnpm run format.fix       # Format code with Prettier
 ```
 
-## 📝 Notes
+## Notes
 
 - **Browser Storage**: User list is stored in `localStorage` and persists across browser sessions
 - **In-Memory Messages**: Chat messages are stored in memory and cleared on page refresh
@@ -220,7 +214,7 @@ pnpm run format.fix       # Format code with Prettier
 
 ## Contributing
 
-Feel free to extend this project:
+To extend this project:
 
 - Add persistence with a database (Supabase, Firebase, etc.)
 - Implement different clustering algorithms
